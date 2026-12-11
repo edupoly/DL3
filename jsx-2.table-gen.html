@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <style>
+        table {
+            border-collapse: collapse;
+            /* Merges double borders into a single line */
+            width: 100%;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid #333;
+            /* Sets width, style, and color */
+        }
+
+        th,
+        td {
+            padding: 8px;
+            /* Adds breathing room inside cells */
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="d3"></div>
+    <script type="text/babel">
+        const employees = [
+            { name: "Aarav Sharma", gender: "Male", company: "TechNova Solutions", age: 29 },
+            { name: "Priya Patel", gender: "Female", company: "Infosys", age: 34 },
+            { name: "Rohan Verma", gender: "Male", company: "Wipro", age: 26 },
+            { name: "Ananya Reddy", gender: "Female", company: "TCS", age: 31 },
+            { name: "Vikram Singh", gender: "Male", company: "HCLTech", age: 42 },
+            { name: "Sneha Nair", gender: "Female", company: "Tech Mahindra", age: 28 },
+            { name: "Karthik Iyer", gender: "Male", company: "Zoho", age: 37 },
+            { name: "Meera Joshi", gender: "Female", company: "Freshworks", age: 25 },
+            { name: "Arjun Rao", gender: "Male", company: "Cognizant", age: 33 },
+            { name: "Divya Menon", gender: "Female", company: "Accenture", age: 39 },
+            { name: "Siddharth Kulkarni", gender: "Male", company: "Capgemini", age: 30 },
+            { name: "Kavita Deshmukh", gender: "Female", company: "Mindtree", age: 45 },
+            { name: "Nikhil Gupta", gender: "Male", company: "Paytm", age: 27 },
+            { name: "Pooja Choudhary", gender: "Female", company: "Flipkart", age: 32 },
+            { name: "Aditya Malhotra", gender: "Male", company: "Swiggy", age: 36 }
+        ];
+
+        var t = <table>
+            {
+                employees.map((emp) => {
+                    return <tr>
+                        <td>{emp.name}</td>
+                        <td>{emp.gender}</td>
+                        <td>{emp.company}</td>
+                        <td>{emp.age}</td>
+                    </tr>
+                })
+            }
+        </table>
+
+        ReactDOM.render(t, document.getElementById("d3"))
+    </script>
+</body>
+
+</html>

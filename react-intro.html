@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+</head>
+
+<body>
+    <h1>Hello HTML H1 Element {10+20}</h1>
+    <div id="d1"></div>
+    <div id="d2"></div>
+    <div id="d3"></div>
+    <script type="text/babel">
+
+        var jh1 = document.createElement("h1")
+        jh1.innerText = `Hello JS H1 Element ${10 + 20}`
+        jh1.style.color = "red"
+        document.getElementById("d1").appendChild(jh1)
+
+        //ReactJS based Element Generation
+        var d = React.createElement("h1", null, "Hello ReactJS H1 Element")
+        ReactDOM.render(d, document.getElementById("d2"))
+
+        //JSX syntax
+        var ar = [15, 27, 19, 10, 23]
+        var j = <h1>Hello JSX H1 Element {ar.map((a) => { return <li>{a}</li> })}</h1>
+        console.log(j);
+        ReactDOM.render(j, document.getElementById("d3"))
+
+    </script>
+</body>
+
+</html>
+<!-- JSX Expressions -->
+<!-- Expression
+    arth exp
+    string exp
+    true && true
+    abc()
+ -->

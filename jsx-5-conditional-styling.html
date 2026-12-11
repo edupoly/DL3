@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <style>
+        .even {
+            color: red;
+            font-size: 2.5em;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            background-color: lightblue;
+        }
+
+        .odd {
+            color: green;
+            font-size: 5.5em;
+            font-family: 'Courier New', Courier, monospace;
+            background-color: magenta;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="d3"></div>
+    <script type="text/babel">
+        var d = +prompt()
+        // var jsxh1 = <h1 style={d % 2 == 0 ? { color: "red" } : { color: "blue" }}>Hello Praveen</h1 >
+        var jsxh1 = <h1 class={d % 2 == 0 ? "even" : "odd"}>Hello Praveen</h1 >
+        ReactDOM.render(jsxh1, document.getElementById("d3"))
+    </script>
+</body>
+
+</html>
